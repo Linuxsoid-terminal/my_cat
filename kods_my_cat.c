@@ -63,6 +63,6 @@ int main (int argc, char *argv[]) {
         ch_simvol_v_file = ch_simvol_v_file + ch_zapis_simvol_v_massive;
     }
     close(perm_adres);
-    printf("Было выведено:\n %zd", ch_simvol_v_file);
+    printf("Было выведено:\n    %zd \n", ch_simvol_v_file);
 
 }
